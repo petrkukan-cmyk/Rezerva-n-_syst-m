@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervační Systém</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="root"></div>
+
+    <!-- Scripts -->
+    <script src="js/theme.js"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/components/header.js"></script>
+    <script src="js/components/navigation.js"></script>
+    <script src="js/components/services.js"></script>
+    <script src="js/components/employees.js"></script>
+    <script src="js/components/reservation-form.js"></script>
+    <script src="js/components/admin-login.js"></script>
+    <script src="js/components/admin-dashboard.js"></script>
+    <script src="js/app.js"></script>
+    
+    <script>
+        // Initialize the application
+        const app = new ReservationApp();
+        app.render();
+        
+        // Re-render on storage changes (for multi-tab sync)
+        window.addEventListener('storage', () => {
+            app.render();
+        });
+    </script>
+</body>
+</html>
